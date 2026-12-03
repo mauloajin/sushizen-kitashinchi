@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "鮨善 北新地 Omakase Sushi",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "18:00-23:00",
+      "火曜日の営業時間": "18:00-23:00",
+      "水曜日の営業時間": "18:00-23:00",
+      "木曜日の営業時間": "18:00-23:00",
+      "金曜日の営業時間": "18:00-23:00",
+      "土曜日の営業時間": "18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=11736942993054538576"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=11736942993054538576",
+    "https://tabelog.com/osaka/A2701/A270101/27147349/",
+    "https://www.instagram.com/sushizen_kitashinchi/"
+  ],
+  "photoSource": {
+    "folder": "1bquitc_zLPjxWUEE5mz_fSUjcjLF0mJX",
+    "hero": {
+      "driveId": "1JstgtFqfw_oCCSlqsTGwGnUQkmaKAMxR",
+      "title": "640x640_rect_c4d4ce0cb178c70ebb69ec5e237faa1b.jpg",
+      "width": 640,
+      "height": 359
+    },
+    "detail": {
+      "driveId": "14ppd0QrGSFNIhZi5dkajkScNLpGIOdEA",
+      "title": "640x640_rect_2d5be5e056cc87e071339f98080166f3.jpg",
+      "width": 640,
+      "height": 359
+    }
+  },
+  "omissions": [
+    "投稿は平日翌2時/21時アラカルト、食べログは23時/20時アラカルトで相違。Google確認で最終確定、暫定は店舗管理の食べログ採用。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
